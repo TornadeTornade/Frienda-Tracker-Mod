@@ -1,7 +1,7 @@
 # 🎮 Frienda Tracker — Minecraft Mod
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.11-brightgreen.svg)](https://minecraft.net)
-[![Loader](https://img.shields.io/badge/Loader-Fabric%20%2F%20Forge-blue.svg)](#)
+[![Loader](https://img.shields.io/badge/Loader-Fabric%20%2F%20-blue.svg)](#)
 [![Database](https://img.shields.io/badge/Database-Supabase-emerald.svg)](https://supabase.com)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 
