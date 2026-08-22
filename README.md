@@ -7,6 +7,6 @@
 
 **Frienda Tracker Mod** est un mod *side-server* (installé uniquement sur le serveur Minecraft) développé pour capturer les statistiques des joueurs en temps réel et les synchroniser de manière asynchrone avec une base de données **Supabase**.
 
-Ce mod alimente directement le dashboard web **[Frienda Tracker Web](frienda-tracker.vercel.app)** (classments, comparateur, hall of fame, graphiques temporels, statut en ligne).
+Ce mod alimente directement le dashboard web **[Frienda Tracker Web](https://frienda-tracker.vercel.app)** (classements, comparateur, hall of fame, graphiques temporels, statut en ligne).
 
 ---
