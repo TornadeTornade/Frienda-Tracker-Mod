@@ -35,8 +35,7 @@ Lien de téléchargement vers curseoforge : https://www.curseforge.com/minecraft
 
 1. Télécharge le dernier fichier `.jar` depuis la section [Releases](../../releases) ou sur **[curseforge](https://www.curseforge.com/minecraft/mc-mods/frienda-tracker)**.
 2. Place le fichier `.jar` dans le dossier `mods/` de ton serveur Minecraft.
-3. Démarre le serveur une première fois pour générer le fichier de configuration `config/frienda_tracker.json`.
-4. Éteins le serveur, complète le fichier de configuration avec tes identifiants Supabase, puis redémarre.
+3. Démarre le serveur
 
 ---
 
