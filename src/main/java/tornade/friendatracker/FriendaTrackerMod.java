@@ -24,9 +24,20 @@ public class FriendaTrackerMod implements ModInitializer {
     public void onInitialize() {
         LOGGER.info("[FriendaTracker] Initialisation du mod");
 
+        // NOUVEAU : à la connexion, on ouvre une session (utilisé par le site
+        // pour le statut "en ligne", le compteur de joueurs connectés dans la
+        // sidebar, l'historique de connexion du profil et la heatmap des
+        // heures de pointe).
+        ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
+            ServerPlayerEntity player = handler.getPlayer();
+            SupabaseUploader.openSession(player.getUuid(), player.getNameForScoreboard());
+        });
+
         ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> {
             ServerPlayerEntity player = handler.getPlayer();
             sendStatsForPlayer(player);
+            // NOUVEAU : on ferme la session ouverte à la connexion.
+            SupabaseUploader.closeSession(player.getUuid());
         });
 
         ServerLifecycleEvents.SERVER_STARTED.register(this::startBatchScheduler);
@@ -34,6 +45,11 @@ public class FriendaTrackerMod implements ModInitializer {
         ServerLifecycleEvents.SERVER_STOPPING.register(server -> {
             LOGGER.info("[FriendaTracker] Serveur en cours d'arrêt, envoi final des stats");
             sendStatsForAllPlayers(server);
+            // NOUVEAU : on ferme proprement toutes les sessions encore ouvertes
+            // (sinon elles resteraient "en ligne" indéfiniment côté site).
+            for (ServerPlayerEntity player : server.getPlayerManager().getPlayerList()) {
+                SupabaseUploader.closeSession(player.getUuid());
+            }
             if (scheduler != null) {
                 scheduler.shutdown();
             }
