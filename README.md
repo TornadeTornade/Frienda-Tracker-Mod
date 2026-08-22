@@ -3,7 +3,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.11-brightgreen.svg)](https://minecraft.net)
 [![Loader](https://img.shields.io/badge/Loader-Fabric-blue.svg)](#)
 [![Database](https://img.shields.io/badge/Database-Supabase-emerald.svg)](https://supabase.com)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-ARR-orange.svg)](LICENSE)
 
 **Frienda Tracker Mod** est un mod *side-server* (installé uniquement sur le serveur Minecraft) développé pour capturer les statistiques des joueurs en temps réel et les synchroniser de manière asynchrone avec une base de données **Supabase**.
 
