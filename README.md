@@ -11,6 +11,7 @@ Ce mod alimente directement le dashboard web **[Frienda Tracker Web](https://fri
 
 Lien de téléchargement vers curseoforge : https://www.curseforge.com/minecraft/mc-mods/frienda-tracker
 
+Lien du discord de support : https://discord.gg/Xzn6YKdmP8
 ---
 
 ## ✨ Fonctionnalités
