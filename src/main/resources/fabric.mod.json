@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "frienda-tracker",
+	"version": "${version}",
+	"name": "Frienda tracker",
+	"description": "Suivi des statistiques des joueurs, public sur le site",
+	"authors": [
+		"tornade_tornade"
+	],
+	"contact": {
+		"homepage": "https://discord.gg/Xzn6YKdmP8",
+		"sources": "https://github.com/TornadeTornade/Frienda-Tracker-Mod/tree/v2.0.0"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/frienda-tracker/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"tornade.friendatracker.FriendaTrackerMod"
+		]
+	},
+	"mixins": [
+		"frienda-tracker.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
